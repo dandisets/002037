@@ -16,7 +16,7 @@
     }
   },
   "age": {
-    "Description": "Postnatal age at perfusion (within 24 h of the final behavioral session: P134 acute, P156 chronic)",
+    "Description": "Postnatal age (days) at the final behavioral session; mice were perfused within 24 h after it",
     "Units": "days"
   },
   "protocol": {
