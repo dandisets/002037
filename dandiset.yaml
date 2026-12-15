@@ -22,8 +22,8 @@ assetsSummary:
   species: []
   variableMeasured: []
 citation: 'Wehr, Michael (2026) Ketamine Does Not Rescue Plaque Load Gap Detection
-  in the 5XFAD Mouse Model of Alzheimer’s Disease: Histology data (Version draft)
-  [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002037/draft'
+  in the 5XFAD Mouse Model of Alzheimer’s Disease: Histology data (Version 0.261215.2105)
+  [Data set]. DANDI Archive. https://doi.org/10.48324/dandi.002037/0.261215.2105'
 contributor:
 - email: alexawriight@gmail.com
   name: Wright, Alexa L
@@ -60,6 +60,7 @@ contributor:
   - dcite:Funder
   schemaKey: Organization
 dateCreated: '2026-10-23T22:21:21.327097+00:00'
+datePublished: '2026-12-15T21:05:08.954580+00:00'
 description: "Raw widefield fluorescence images of Aβ42 immunolabeling and DAPI in
   brain sections from hemizygous 5XFAD mice, supporting Wright AL, Weible AP, Estes
   OB, Wehr M (2025) \"Ketamine does not rescue plaque load or gap detection in the
@@ -86,6 +87,7 @@ description: "Raw widefield fluorescence images of Aβ42 immunolabeling and DAPI
   1531, whose metadata were re-linked by acquisition timestamp. Includes all mice
   in the published analysis; counts may differ from the paper's Methods due to mice
   excluded for Pde6b genotype."
+doi: 10.48324/dandi.002037/0.261215.2105
 ethicsApproval:
 - contactPoint:
     email: iacuc@uoregon.edu
@@ -93,7 +95,7 @@ ethicsApproval:
     url: http://iacuc.uoregon.edu
   identifier: 'IPROTO202400000003 '
   schemaKey: EthicsApproval
-id: DANDI:002037/draft
+id: DANDI:002037/0.261215.2105
 identifier: DANDI:002037
 keywords:
 - Alzheimer’s disease, 5XFAD, amyloid beta, Aβ42, ketamine, plaque load, auditory
@@ -101,9 +103,21 @@ keywords:
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
-- https://api.dandiarchive.org/api/dandisets/002037/versions/draft/assets/
+- https://dandiarchive.s3.amazonaws.com/dandisets/002037/0.261215.2105/assets.yaml
 name: 'Ketamine Does Not Rescue Plaque Load Gap Detection in the 5XFAD Mouse Model
   of Alzheimer’s Disease: Histology data'
+publishedBy:
+  endDate: '2026-12-15T21:05:08.954580+00:00'
+  id: urn:uuid:1eda28a0-6c86-450c-a6b9-a3e5cfd06c5a
+  name: DANDI publish
+  schemaKey: PublishActivity
+  startDate: '2026-12-15T21:05:08.954580+00:00'
+  wasAssociatedWith:
+  - id: urn:uuid:a955548a-8c09-44d3-adcf-14801ca82206
+    identifier: RRID:SCR_017571
+    name: DANDI API
+    schemaKey: Software
+    version: 0.1.0
 relatedResource:
 - identifier: doi.org/10.3389/fnagi.2025.1505908
   name: Ketamine does not rescue plaque load or gap detection in the 5XFAD mouse model
@@ -124,6 +138,6 @@ relatedResource:
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
-url: https://dandiarchive.org/dandiset/002037/draft
-version: draft
+url: https://dandiarchive.org/dandiset/002037/0.261215.2105
+version: 0.261215.2105
 wasGeneratedBy: []
